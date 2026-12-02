@@ -6,25 +6,27 @@ const CHAPTER_EXERCISES = [
         "type": "单选",
         "question": "下列关于遥感平台和传感器的对应，正确的是（　）",
         "choices": [
-          "无人机是平台，多光谱相机是传感器",
           "无人机是传感器，镜头是平台",
+          "无人机是平台，多光谱相机是传感器",
           "GIS是平台，GNSS是光源",
           "影像是传感器，卫星是地物"
         ],
-        "answer": "A",
-        "explanation": "平台承载传感器，无人机可搭载不同载荷。"
+        "answer": "B",
+        "explanation": "平台承载传感器，无人机可搭载不同载荷。",
+        "previousCorrectOption": "A"
       },
       {
         "type": "单选",
         "question": "监测湖泊面积多年变化时，遥感最突出的优势之一是（　）",
         "choices": [
           "只能单次采集",
-          "可重复覆盖大范围",
+          "完全不受云影响",
           "不需要进行验证",
-          "完全不受云影响"
+          "可重复覆盖大范围"
         ],
-        "answer": "B",
-        "explanation": "多时相遥感便于获取大范围变化信息。"
+        "answer": "D",
+        "explanation": "多时相遥感便于获取大范围变化信息。",
+        "previousCorrectOption": "B"
       },
       {
         "type": "判断",
@@ -77,13 +79,14 @@ const CHAPTER_EXERCISES = [
         "type": "单选",
         "question": "造成可见光波段晴空短波散射较强的主要机制是（　）",
         "choices": [
-          "瑞利散射",
           "全反射",
+          "瑞利散射",
           "地形叠掩",
           "激光测距"
         ],
-        "answer": "A",
-        "explanation": "分子尺度远小于波长时，瑞利散射对短波更强。"
+        "answer": "B",
+        "explanation": "分子尺度远小于波长时，瑞利散射对短波更强。",
+        "previousCorrectOption": "A"
       },
       {
         "type": "单选",
@@ -91,11 +94,12 @@ const CHAPTER_EXERCISES = [
         "choices": [
           "3倍",
           "9倍",
-          "27倍",
-          "81倍"
+          "81倍",
+          "27倍"
         ],
-        "answer": "D",
-        "explanation": "按 $M=\\sigma T^4$，比值为 $3^4=81$。"
+        "answer": "C",
+        "explanation": "按 $M=\\sigma T^4$，比值为 $3^4=81$。",
+        "previousCorrectOption": "D"
       },
       {
         "type": "判断",
@@ -160,13 +164,14 @@ const CHAPTER_EXERCISES = [
         "type": "单选",
         "question": "增大量化位数通常有助于（　）",
         "choices": [
-          "表示更多离散信号等级",
           "必然提高地面几何分辨能力",
+          "表示更多离散信号等级",
           "消除所有噪声",
           "扩大轨道半径"
         ],
-        "answer": "A",
-        "explanation": "位数与量化等级有关，实际有效精度还受噪声影响。"
+        "answer": "B",
+        "explanation": "位数与量化等级有关，实际有效精度还受噪声影响。",
+        "previousCorrectOption": "A"
       },
       {
         "type": "判断",
@@ -219,13 +224,14 @@ const CHAPTER_EXERCISES = [
         "type": "单选",
         "question": "航向重叠度相同时，邻接航片能共同覆盖更多地面的直接结果之一是（　）",
         "choices": [
-          "可提供立体观测的共同区域",
+          "无需任何控制信息",
           "完全消除地形影响",
           "自动得到地表反射率",
-          "无需任何控制信息"
+          "可提供立体观测的共同区域"
         ],
-        "answer": "A",
-        "explanation": "立体摄影利用不同视点观察共同区域。"
+        "answer": "D",
+        "explanation": "立体摄影利用不同视点观察共同区域。",
+        "previousCorrectOption": "A"
       },
       {
         "type": "单选",
@@ -361,25 +367,27 @@ const CHAPTER_EXERCISES = [
         "type": "单选",
         "question": "地面平静水面在某些SAR几何条件下呈暗色的重要原因是（　）",
         "choices": [
-          "镜面反射使较少能量返回传感器",
           "水面从不反射微波",
+          "镜面反射使较少能量返回传感器",
           "雷达只接收可见光",
           "水面高程必为零"
         ],
-        "answer": "A",
-        "explanation": "回波还受风浪、入射角和表面状态影响。"
+        "answer": "B",
+        "explanation": "回波还受风浪、入射角和表面状态影响。",
+        "previousCorrectOption": "A"
       },
       {
         "type": "单选",
         "question": "激光雷达点云可直接提供的主要信息是（　）",
         "choices": [
-          "三维空间采样点及其附加属性",
+          "不受遮挡的完整地形",
           "自动准确的树种名称",
           "所有地下矿物种类",
-          "不受遮挡的完整地形"
+          "三维空间采样点及其附加属性"
         ],
-        "answer": "A",
-        "explanation": "进一步分类和参数反演仍需处理与验证。"
+        "answer": "D",
+        "explanation": "进一步分类和参数反演仍需处理与验证。",
+        "previousCorrectOption": "A"
       },
       {
         "type": "判断",
@@ -432,13 +440,14 @@ const CHAPTER_EXERCISES = [
         "type": "单选",
         "question": "控制点参与拟合影像与目标坐标之间变换关系的主要步骤是（　）",
         "choices": [
-          "几何校正",
           "监督分类训练",
+          "几何校正",
           "光谱分段命名",
           "发送雷达脉冲"
         ],
-        "answer": "A",
-        "explanation": "几何模型及控制点共同用于确定空间映射。"
+        "answer": "B",
+        "explanation": "几何模型及控制点共同用于确定空间映射。",
+        "previousCorrectOption": "A"
       },
       {
         "type": "单选",
@@ -503,25 +512,27 @@ const CHAPTER_EXERCISES = [
         "type": "单选",
         "question": "关于非监督分类，正确的是（　）",
         "choices": [
-          "聚类结果需要结合实际地物解释",
-          "不可能使用多个波段",
           "自动提供完全正确的类别名称",
+          "不可能使用多个波段",
+          "聚类结果需要结合实际地物解释",
           "无须评估分类精度"
         ],
-        "answer": "A",
-        "explanation": "光谱聚类类与地物语义类别可能并不一一对应。"
+        "answer": "C",
+        "explanation": "光谱聚类类与地物语义类别可能并不一一对应。",
+        "previousCorrectOption": "A"
       },
       {
         "type": "单选",
         "question": "以“参考类别为行，分类结果为列”的矩阵中，某类用户精度分母是（　）",
         "choices": [
           "该参考类行总数",
-          "该预测类别列总数",
           "全体对角线之和",
+          "该预测类别列总数",
           "该行该列之和"
         ],
-        "answer": "B",
-        "explanation": "用户精度是正确预测数除以预测为该类的总数。"
+        "answer": "C",
+        "explanation": "用户精度是正确预测数除以预测为该类的总数。",
+        "previousCorrectOption": "B"
       },
       {
         "type": "判断",
@@ -574,13 +585,14 @@ const CHAPTER_EXERCISES = [
         "type": "单选",
         "question": "比较两个时期城市建设用地面积前，最必要的步骤之一是（　）",
         "choices": [
-          "统一坐标和分类标准并验证结果",
+          "把两期像元数直接相减而不核对分辨率",
           "只比较图像颜色",
           "忽略云和阴影",
-          "把两期像元数直接相减而不核对分辨率"
+          "统一坐标和分类标准并验证结果"
         ],
-        "answer": "A",
-        "explanation": "空间对齐、类别与尺度一致是变化统计的基础。"
+        "answer": "D",
+        "explanation": "空间对齐、类别与尺度一致是变化统计的基础。",
+        "previousCorrectOption": "A"
       },
       {
         "type": "单选",

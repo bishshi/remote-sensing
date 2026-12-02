@@ -3,7 +3,7 @@ const Exercises=(()=>{
  const KEY='remote-sensing-exercise-mistakes-v1';let wrong={};try{wrong=JSON.parse(localStorage.getItem(KEY)||'{}')||{}}catch{wrong={}}
  function persist(){try{localStorage.setItem(KEY,JSON.stringify(wrong));return true}catch{return false}}
  function idFor(n,i){return `${n}-${i}`}
- function validRecord(record,q){return record&&record.question===q.question&&record.answer===q.answer}
+ function validRecord(record,q){return record&&record.question===q.question&&(record.answer===q.answer||(q.previousCorrectOption!==undefined&&record.answer===q.previousCorrectOption))}
  function render(root,chapter,typeset){
   const total=CHAPTER_EXERCISES.reduce((s,c)=>s+c.items.length,0);
   root.innerHTML=`<p class="feature-intro">按章节复习，共 ${total} 题。选择题和判断题可即时检查；答错会记录到本机错题。其他题型请自行作答后对照解析，题目并非教师原题。</p><div class="exercise-toolbar"><label>选择章节 <select id="exercise-chapter">${CHAPTER_EXERCISES.map((c,i)=>`<option value="${i+1}">${esc(c.title)}</option>`).join('')}</select></label><label><input type="checkbox" id="exercise-wrong-only"> 只看本章错题</label><span id="exercise-count"></span></div><p class="exercise-storage" id="exercise-storage">错题记录仅保存在当前浏览器，不会自动同步到其他设备。</p><div id="exercise-list"></div>`;
